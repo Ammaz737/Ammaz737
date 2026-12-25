@@ -21,6 +21,21 @@ Currently at **GCS Pvt Ltd** as an Agentic AI Engineer, delivering enterprise LL
 
 ---
 
+---
+
+## Toolzavro — Free Online Tools
+
+I build and run **[Toolzavro](https://www.toolzavro.com)**, a free no-sign-up toolkit with 207 tools for students, teachers, office workers and small businesses.
+
+Focused tools:
+- [No Tax on Overtime Calculator](https://www.toolzavro.com/tools/no-tax-on-overtime-calculator)
+- [Texas Paycheck Calculator](https://www.toolzavro.com/tools/texas-paycheck-calculator)
+- [Easy Grader](https://www.toolzavro.com/tools/easy-grader)
+- [Grade Calculator](https://www.toolzavro.com/tools/grade-calculator)
+- [Citation Generator](https://www.toolzavro.com/tools/citation-generator)
+- [PDF to Excel](https://www.toolzavro.com/tools/pdf-to-excel)
+- [PDF to Word](https://www.toolzavro.com/tools/pdf-to-word)
+
 ## Production Work
 
 ### Crime Intelligence Platform
